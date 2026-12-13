@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 0.9.0 — 13/12/2026
+
+- Comparação regional de DEC e FEC nas duas fases climáticas em relação à neutralidade.
+- Dicionário das referências e dos desvios sazonais.
+- Seleção dos pares da Light pelo nome, com verificação da média e teste de inversão da ordem das empresas.
+- Revisão do texto sobre a aplicação dos resultados ao planejamento de equipes.
+
 ## 0.7.1 — 13/12/2026
 
 - Contexto profissional na Light e limites dos indicadores históricos para o planejamento de equipes em 2026/2027.

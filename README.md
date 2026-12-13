@@ -1,6 +1,6 @@
 # El Niño, La Niña e continuidade do fornecimento de energia elétrica no Brasil
 
-**MVP de Análise de Dados e Boas Práticas** · v0.7.1 · 13/12/2026
+**MVP de Análise de Dados e Boas Práticas** · v0.9.0 · 13/12/2026
 
 [Executar no Google Colab](https://colab.research.google.com/github/MarcioPraia/MVP-Energia-Clima/blob/main/MVP_Energia_Clima.ipynb) · [Ler o notebook com resultados](MVP_Energia_Clima.ipynb) · [Histórico de versões](CHANGELOG.md)
 
@@ -71,6 +71,10 @@ O índice climático é comum a todo o país. Milhares de conjuntos observados n
 | dec_h | Duração equivalente por unidade consumidora | Horas decimais | Derivada do DEC apurado |
 | fec | Frequência equivalente por unidade consumidora | Interrupções por unidade | Derivada do FEC apurado |
 | regiao | Região do agente em 2025 | Categoria, cinco regiões brasileiras | Somente no recorte exploratório do notebook |
+| dec_h_ref | Mediana do DEC nos meses neutros da mesma empresa e mês do calendário | Real, horas | Referência sazonal |
+| fec_ref | Mediana do FEC nos meses neutros da mesma empresa e mês do calendário | Real, interrupções por unidade | Referência sazonal |
+| dec_h_desvio | dec_h menos dec_h_ref | Real, horas | Exige DEC e referência válidos |
+| fec_desvio | fec menos fec_ref | Real, interrupções por unidade | Exige FEC e referência válidos |
 
 Ausência de medição não significa zero. Manter valores ausentes e informar a cobertura para cada indicador. Investigar chaves repetidas antes de converter os indicadores em colunas. Identificadores não entram em médias ou correlações.
 

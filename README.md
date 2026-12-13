@@ -86,11 +86,3 @@ Ausência de medição não significa zero. Manter valores ausentes e informar a
 O [painel mensal](dados/continuidade_clima.csv.gz) contém 596.974 linhas únicas por competência, CNPJ e conjunto. O [relatório de cobertura](dados/cobertura.csv) contabiliza meses com ao menos um registro por combinação de CNPJ e sigla. Das 115 combinações, 67 aparecem nos 192 meses. Isso não garante que todos os conjuntos permaneçam os mesmos. A LIGHT SESA tem 19.956 linhas nos 192 meses, todas com DEC e FEC.
 
 O [domínio da ANEEL](dados/dominio-indicadores.csv) identifica os totais de três minutos pelas siglas exatas DEC e FEC. Dos 1.979.994 registros selecionados, 786.177 repetiam a mesma chave, indicador e valor. Mantivemos uma ocorrência por medição. Não houve valores divergentes na mesma chave. A transformação em duas colunas preservou 1 ausência de DEC e 130 de FEC. Não houve valores negativos. A releitura confirmou a ordenação e unicidade das chaves e a correspondência de todas as linhas com o ONI. São 51 meses de El Niño, 50 de La Niña e 91 neutros.
-
-### Reprodução
-
-Para usar o painel, basta o CSV compactado em UTF-8, com separador vírgula e ponto decimal. Ler `cnpj` e `conjunto` como texto. Esses campos correspondem a NumCNPJ e IdeConjUndConsumidoras. A coluna `agente` contém SigAgente sem espaços externos.
-
-Para reconstruir o painel, baixar [2010–2019](https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7/resource/b4dbdc46-a8a3-4e5d-9565-9f23b1156496/download/indicadores-continuidade-coletivos-2010-2019.zip) e [2020–2029](https://dadosabertos.aneel.gov.br/dataset/d5f0712e-62f6-4736-8dff-9991f10758a7/resource/4493985c-baea-429c-9df5-3030422c71d7/download/indicadores-continuidade-coletivos-2020-2029.zip) para uma pasta chamada `originais`. Executar `python integrar.py originais` na raiz do projeto com Python 3.12, sem pacotes adicionais. O script verifica o SHA-256 dos ZIPs baixados em 13/12/2026. A ANEEL atualiza os arquivos e uma revisão diferente exige nova conferência. Para verificar somente a cópia entregue e regenerar a cobertura, usar `python -c "import integrar; integrar.conferir()"`.
-
-Base derivada disponibilizada sob [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), com dados da ANEEL e índice histórico NOAA/CPC.

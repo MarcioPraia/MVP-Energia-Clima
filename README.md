@@ -4,7 +4,7 @@ MVP de Análise de Dados e Boas Práticas · v0.4 · 13/12/2026
 
 ## Como executar
 
-Abra o [notebook executado](MVP_Energia_Clima.ipynb) no Jupyter com a pasta `dados` ao lado. Para reproduzir o ambiente local, use Python 3.12 e `python -m pip install -r requirements.txt`. Selecione esse kernel, reinicie e execute todas as células. O notebook lê diretamente o painel compactado. Para teste manual no Colab, selecione `continuidade_clima.csv.gz` quando solicitado. A entrega pública ainda depende do GitHub do autor, da URL Raw, da identificação e da verificação do link do Colab.
+[Abrir no Google Colab](https://colab.research.google.com/github/MarcioPraia/MVP-Energia-Clima/blob/main/MVP_Energia_Clima.ipynb) ou consultar o [notebook executado](MVP_Energia_Clima.ipynb). Execute todas as células em ordem. O notebook baixa o painel de uma revisão fixa deste repositório e verifica seu SHA-256. Para reproduzir o ambiente local, use Python 3.12 e `python -m pip install -r requirements.txt`.
 
 Em 66 empresas com os dois indicadores nos 192 meses, a diferença de DEC entre El Niño e neutralidade passou de +11,7 para +2,2 minutos após ajuste pelo mês do calendário. A associação é descritiva.
 

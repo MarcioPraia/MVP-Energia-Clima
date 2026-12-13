@@ -8,4 +8,4 @@ Primeira versão sob controle do Git. Reúne o trabalho desenvolvido antes da cr
 - Notebook executado com análise de 66 distribuidoras, comparação sazonal e recorte exploratório da Light.
 - Documentação das fontes, decisões de tratamento e uso de IA.
 
-A publicação no GitHub e a validação no Colab ficam para uma versão posterior.
+- Carregamento via GitHub Raw testado em kernel local e link para o Google Colab.

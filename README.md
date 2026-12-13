@@ -1,8 +1,8 @@
 # El Niño, La Niña e continuidade do fornecimento de energia elétrica no Brasil
 
-**MVP de Análise de Dados e Boas Práticas** · v1.0.0 · 13/12/2026
+**MVP de Análise de Dados e Boas Práticas** · v1.0.1 · 13/12/2026
 
-[Executar no Google Colab](https://colab.research.google.com/github/MarcioPraia/MVP-Energia-Clima/blob/v1.0.0/MVP_Energia_Clima.ipynb) · [Ler o notebook com resultados](MVP_Energia_Clima.ipynb) · [Histórico de versões](CHANGELOG.md)
+[Executar no Google Colab](https://colab.research.google.com/github/MarcioPraia/MVP-Energia-Clima/blob/v1.0.1/MVP_Energia_Clima.ipynb) · [Ler o notebook com resultados](MVP_Energia_Clima.ipynb) · [Histórico de versões](CHANGELOG.md)
 
 **Quanto da diferença entre meses de El Niño e meses neutros permanece quando levamos em conta a época do ano?** Nas 66 empresas com séries completas, a diferença média mensal de duração das interrupções caiu de **11,7 para 2,2 minutos** após o ajuste sazonal.
 

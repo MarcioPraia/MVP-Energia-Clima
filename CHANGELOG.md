@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 1.0.1 — 13/12/2026
+
+- Ampliação da conclusão com as implicações para o planejamento da Light, as limitações dos indicadores mensais e os próximos passos.
+
 ## 1.0.0 — 13/12/2026
 
 - Entrega acadêmica com identificação na capa e links do Colab fixados na versão publicada.

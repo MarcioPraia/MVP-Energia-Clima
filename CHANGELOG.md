@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.6.0 — 13/12/2026
+
+- Evolução anual das médias mensais de DEC e FEC da Light, Enel RJ, EDP SP e EDP ES.
+- Comparação por fase climática com cobertura verificada nos 192 meses.
+- Teste de sensibilidade à escolha dos pares e atualização da resposta à H4.
+
 ## 0.5.0 — 13/12/2026
 
 - Linha do tempo do ONI e séries mensais de DEC e FEC com médias móveis de 12 meses.

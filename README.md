@@ -1,6 +1,8 @@
 # El Niño, La Niña e continuidade do fornecimento de energia elétrica no Brasil
 
-MVP de Análise de Dados e Boas Práticas · v0.5.0 · 13/12/2026
+MVP de Análise de Dados e Boas Práticas · v0.6.0 · 13/12/2026
+
+Na seção 5.7, comparamos Light, Enel RJ, EDP SP e EDP ES nos mesmos 192 meses. Durante El Niño, o DEC mensal da Light ficou 8,5 minutos abaixo da média dos três pares e 5,7 minutos acima da média das duas EDPs. A escolha dos pares muda a conclusão. Usamos medianas dos conjuntos, sem ponderação por consumidores.
 
 Na seção 5.6, os gráficos mostram a evolução mensal do ONI, do DEC e do FEC. No painel de 66 empresas, janeiro superou junho em cerca de 41 minutos de DEC, em média. As correlações contemporâneas entre o ONI e os desvios sazonais foram fracas (DEC 0,0873 e FEC −0,0344). A tendência de queda dos indicadores ainda requer análise separada.
 

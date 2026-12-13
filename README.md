@@ -1,16 +1,27 @@
 # El Niño, La Niña e continuidade do fornecimento de energia elétrica no Brasil
 
-MVP de Análise de Dados e Boas Práticas · v0.6.0 · 13/12/2026
+**MVP de Análise de Dados e Boas Práticas** · v0.7.0 · 13/12/2026
 
-Na seção 5.7, comparamos Light, Enel RJ, EDP SP e EDP ES nos mesmos 192 meses. Durante El Niño, o DEC mensal da Light ficou 8,5 minutos abaixo da média dos três pares e 5,7 minutos acima da média das duas EDPs. A escolha dos pares muda a conclusão. Usamos medianas dos conjuntos, sem ponderação por consumidores.
+[Executar no Google Colab](https://colab.research.google.com/github/MarcioPraia/MVP-Energia-Clima/blob/main/MVP_Energia_Clima.ipynb) · [Ler o notebook com resultados](MVP_Energia_Clima.ipynb) · [Histórico de versões](CHANGELOG.md)
 
-Na seção 5.6, os gráficos mostram a evolução mensal do ONI, do DEC e do FEC. No painel de 66 empresas, janeiro superou junho em cerca de 41 minutos de DEC, em média. As correlações contemporâneas entre o ONI e os desvios sazonais foram fracas (DEC 0,0873 e FEC −0,0344). A tendência de queda dos indicadores ainda requer análise separada.
+**Quanto da diferença entre meses de El Niño e meses neutros permanece quando levamos em conta a época do ano?** Nas 66 empresas com séries completas, a diferença média mensal de duração das interrupções caiu de **11,7 para 2,2 minutos** após o ajuste sazonal.
+
+| Recorte | Resultado | Onde conferir |
+|---|---|---|
+| 192 meses, de 2010 a 2025 | O FEC passou de +0,0436 para −0,0490 interrupção por unidade na comparação de El Niño com a fase neutra após o ajuste. | Figura 2 |
+| Sazonalidade | Janeiro teve cerca de 41 minutos de DEC a mais que junho, em média. | Figura 6 |
+| Intensidade do ONI | As correlações com os desvios de DEC e FEC foram 0,0873 e −0,0344. | Figura 7 |
+| Light em meses de El Niño | O DEC ficou 8,5 minutos abaixo da média de Enel RJ, EDP SP e EDP ES e 5,7 minutos acima da média das duas EDPs. | Figura 9 |
+
+A análise descreve associações. A fase climática não mede as condições meteorológicas locais. Os indicadores de cada empresa são medianas dos conjuntos, sem ponderação pelo número de consumidores.
 
 ## Como executar
 
-[Abrir no Google Colab](https://colab.research.google.com/github/MarcioPraia/MVP-Energia-Clima/blob/main/MVP_Energia_Clima.ipynb) ou consultar o [notebook executado](MVP_Energia_Clima.ipynb). Execute todas as células em ordem. O notebook baixa o painel de uma revisão fixa deste repositório e verifica seu SHA-256. Para reproduzir o ambiente local, use Python 3.12 e `python -m pip install -r requirements.txt`.
+1. Abra o notebook pelo link do Colab e selecione um ambiente Python.
+2. Execute todas as células em ordem. O notebook baixa o [painel compactado](https://raw.githubusercontent.com/MarcioPraia/MVP-Energia-Clima/d171374b65f1c4b0dfa7ed505e4263159e82279e/dados/continuidade_clima.csv.gz) de um commit fixo e verifica o SHA-256 antes da leitura.
+3. Confira as nove figuras e as respostas na seção 6. Para verificar a preparação dos dados, consulte a seção 3 deste README.
 
-Em 66 empresas com os dois indicadores nos 192 meses, a diferença de DEC entre El Niño e neutralidade passou de +11,7 para +2,2 minutos após ajuste pelo mês do calendário. A associação é descritiva.
+Para reproduzir o ambiente local, use Python 3.12, instale as [dependências](requirements.txt) com `python -m pip install -r requirements.txt` e selecione o kernel no VS Code ou Jupyter. É necessário acesso ao GitHub durante a carga.
 
 ## 1. Problema e perguntas
 
@@ -18,14 +29,14 @@ Em 66 empresas com os dois indicadores nos 192 meses, a diferença de DEC entre 
 
 Uma distribuidora pode registrar interrupções mais longas sem que elas se tornem mais frequentes. Para orientar investigações sobre contingência e restabelecimento, vamos examinar separadamente a duração (DEC) e a frequência (FEC) das interrupções. O objetivo é verificar se esses indicadores variam entre fases climáticas quando comparamos os mesmos meses do calendário.
 
-O recorte proposto vai de janeiro de 2010 a dezembro de 2025. Cada observação corresponde a um conjunto de unidades consumidoras de uma distribuidora em um mês. A comparação entre empresas usará a mediana mensal dos conjuntos, com peso igual por conjunto. Ela descreve o conjunto típico e não representa o indicador regulatório da distribuidora nem a experiência do consumidor médio.
+O recorte vai de janeiro de 2010 a dezembro de 2025. Cada observação corresponde a um conjunto de unidades consumidoras de uma distribuidora em um mês. A comparação entre empresas usa a mediana mensal dos conjuntos, com peso igual por conjunto. Ela descreve o conjunto típico e não representa o indicador regulatório da distribuidora nem a experiência do consumidor médio.
 
 ### 1.2 Perguntas ou hipóteses
 
 - **H1** — Em meses de El Niño, quanto o DEC difere do observado em meses neutros da mesma época do ano?
 - **H2** — Como o FEC varia entre El Niño, La Niña e neutralidade?
-- **H3** — A direção e a magnitude dessas diferenças variam entre regiões do Brasil?
-- **H4** — Como as diferenças observadas na Light se comparam às das demais distribuidoras do Sudeste nos mesmos meses?
+- **H3** — A direção e a magnitude dessas diferenças variam entre os grupos regionais das 12 empresas identificadas?
+- **H4** — Como as diferenças observadas na Light se comparam às dos três pares selecionados no Sudeste nos mesmos meses?
 
 O índice climático é comum a todo o país. Milhares de conjuntos observados no mesmo mês não representam milhares de episódios climáticos independentes. A análise descritiva não identifica causas nem mede chuvas locais. Mudanças na rede, na composição dos conjuntos e nas regras de apuração podem afetar as comparações.
 
@@ -63,9 +74,10 @@ Ausência de medição não significa zero. Manter valores ausentes e informar a
 
 ### Critérios de comparação
 
-1. Classificar como El Niño as sequências de pelo menos cinco trimestres móveis consecutivos com ONI ≥ +0,5 °C e como La Niña as sequências com ONI ≤ −0,5 °C. Classificar os demais períodos observados como neutros para este estudo. Aplicar a regra antes de recortar os 192 meses.
-2. Cruzar pela competência, exigindo uma única linha climática por mês. Verificar contagens antes e depois e listar meses sem correspondência.
-3. Comparar as medianas brutas por fase com as diferenças em relação à mediana dos meses neutros do mesmo mês do calendário e da mesma distribuidora. Sem referência neutra, registrar a comparação como indisponível. Para H4, excluir a Light do grupo de referência e dar o mesmo peso a cada outra empresa.
+1. Classificamos os episódios com pelo menos cinco trimestres móveis consecutivos de ONI ≥ +0,5 °C ou ≤ −0,5 °C. Aplicamos a regra antes do recorte temporal.
+2. Vinculamos o ONI a cada competência e calculamos a mediana dos conjuntos para cada empresa e mês. Das 67 empresas com registros nos 192 meses, 66 tinham ambos os indicadores em todos os meses.
+3. Para cada empresa e mês do calendário, subtraímos a mediana das observações neutras correspondentes. Comparamos a média dos desvios de cada fase com a média dos desvios neutros. Repetimos a comparação com os valores sem ajuste na Figura 2.
+4. Na Figura 9, comparamos a Light com a média dos outros três agentes na mesma fase, atribuindo peso igual a cada empresa. Essa comparação usa os valores sem ajuste.
 
 ## 3. Integração e cobertura
 

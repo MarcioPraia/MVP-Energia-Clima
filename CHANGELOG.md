@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.7.0 — 13/12/2026
+
+- Capa com resultado principal e sumário com links para nove seções.
+- Revisão dos gráficos, das tabelas e da descrição do ajuste sazonal.
+- Reutilização da função de leitura e verificação dos resultados numéricos após nova execução.
+
 ## 0.6.0 — 13/12/2026
 
 - Evolução anual das médias mensais de DEC e FEC da Light, Enel RJ, EDP SP e EDP ES.

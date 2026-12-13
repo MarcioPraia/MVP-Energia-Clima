@@ -1,6 +1,6 @@
 # El Niño, La Niña e continuidade do fornecimento de energia elétrica no Brasil
 
-**MVP de Análise de Dados e Boas Práticas** · v0.7.0 · 13/12/2026
+**MVP de Análise de Dados e Boas Práticas** · v0.7.1 · 13/12/2026
 
 [Executar no Google Colab](https://colab.research.google.com/github/MarcioPraia/MVP-Energia-Clima/blob/main/MVP_Energia_Clima.ipynb) · [Ler o notebook com resultados](MVP_Energia_Clima.ipynb) · [Histórico de versões](CHANGELOG.md)
 
@@ -26,6 +26,8 @@ Para reproduzir o ambiente local, use Python 3.12, instale as [dependências](re
 ## 1. Problema e perguntas
 
 ### 1.1 Contexto e objetivo
+
+Trabalho na Light e acompanhei a ampliação significativa da capacidade de atendimento emergencial na preparação para o El Niño de 2026/2027. As equipes contratadas já estão em campo. Essa experiência motivou o estudo sobre quando manter o reforço, mobilizá-lo novamente ou realocar equipes. A análise histórica termina em 2025 e não avalia a eficácia dessa contratação.
 
 Uma distribuidora pode registrar interrupções mais longas sem que elas se tornem mais frequentes. Para orientar investigações sobre contingência e restabelecimento, vamos examinar separadamente a duração (DEC) e a frequência (FEC) das interrupções. O objetivo é verificar se esses indicadores variam entre fases climáticas quando comparamos os mesmos meses do calendário.
 

@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.7.1 — 13/12/2026
+
+- Contexto profissional na Light e limites dos indicadores históricos para o planejamento de equipes em 2026/2027.
+
 ## 0.7.0 — 13/12/2026
 
 - Capa com resultado principal e sumário com links para nove seções.

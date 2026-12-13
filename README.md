@@ -17,11 +17,7 @@ A análise descreve associações. A fase climática não mede as condições me
 
 ## Como executar
 
-1. Abra o notebook pelo link do Colab e selecione um ambiente Python.
-2. Execute todas as células em ordem. O notebook baixa o [painel compactado](https://raw.githubusercontent.com/MarcioPraia/MVP-Energia-Clima/d171374b65f1c4b0dfa7ed505e4263159e82279e/dados/continuidade_clima.csv.gz) de um commit fixo e verifica o SHA-256 antes da leitura.
-3. Confira as nove figuras e as respostas na seção 6. Para verificar a preparação dos dados, consulte a seção 3 deste README.
-
-Para reproduzir o ambiente local, use Python 3.12, instale as [dependências](requirements.txt) com `python -m pip install -r requirements.txt` e selecione o kernel no VS Code ou Jupyter. É necessário acesso ao GitHub durante a carga.
+O notebook pode ser executado pelo Google Colab. Os dados são carregados diretamente deste repositório. As dependências estão disponíveis no arquivo requirements.txt.
 
 ## 1. Problema e perguntas
 

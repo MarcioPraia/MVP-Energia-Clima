@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.9.1 — 13/12/2026
+
+- Ajuste da tabela do checklist para o Google Colab após a execução das 15 células de código da versão 0.9.0. O código permanece igual.
+
 ## 0.9.0 — 13/12/2026
 
 - Comparação regional de DEC e FEC nas duas fases climáticas em relação à neutralidade.

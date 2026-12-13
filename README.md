@@ -1,6 +1,6 @@
 # El Niño, La Niña e continuidade do fornecimento de energia elétrica no Brasil
 
-**MVP de Análise de Dados e Boas Práticas** · v0.9.0 · 13/12/2026
+**MVP de Análise de Dados e Boas Práticas** · v0.9.1 · 13/12/2026
 
 [Executar no Google Colab](https://colab.research.google.com/github/MarcioPraia/MVP-Energia-Clima/blob/main/MVP_Energia_Clima.ipynb) · [Ler o notebook com resultados](MVP_Energia_Clima.ipynb) · [Histórico de versões](CHANGELOG.md)
 

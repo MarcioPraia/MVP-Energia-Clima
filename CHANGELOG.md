@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 0.5.0 — 13/12/2026
+
+- Linha do tempo do ONI e séries mensais de DEC e FEC com médias móveis de 12 meses.
+- Mapas de calor por ano e mês para as 66 empresas com séries completas.
+- Dispersão e correlações mensais antes e depois do ajuste sazonal.
+- Interpretações das figuras 4 a 7 e revisão da conclusão e do checklist.
+
 ## 0.4.0 — 13/12/2026
 
 Primeira versão sob controle do Git. Reúne o trabalho desenvolvido antes da criação do repositório.
